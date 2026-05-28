@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahek kasundra Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+        <a href="#" class="logo">Mahek Kasundra</a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+
+    <section class="home" id="home">
+
+        <div class="home-content">
+
+            <h3>Hello, It's Me</h3>
+
+            <h1>Mahek Kasundra</h1>
+
+            <h3>And I'm a <span>Android Developer</span></h3>
+
+            <p>
+                I build modern Android applications with beautiful UI and smooth performance.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="https://github.com/mahekkasundra120904-max"><i class="fa-brands fa-github"></i></a>
+
+                <a href="https://www.linkedin.com/in/mahek-kasundra-9258a4336"><i class="fa-brands fa-linkedin"></i></a>
+
+            </div>
+
+            <a href="resume.pdf" class="btn" download>
+                Download CV
+            </a>
+
+        </div>
+
+
+        <div class="home-image">
+
+            <img src="images/profile.jpeg">
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===== ABOUT SECTION ===== -->
+
+    <section class="about" id="about">
+
+        <!-- CONTENT -->
+
+        <div class="about-content">
+
+            <h4>GET TO KNOW ME</h4>
+
+            <h1>About <span>Me</span></h1>
+
+            <h2>Android Developer</h2>
+
+            <p>
+                I am a passionate Android Developer currently pursuing MCA.
+                I create modern Android applications.
+            </p>
+
+            <!-- HIDDEN DETAILS -->
+
+            <div id="moreContent" style="display:none;">
+
+                <div class="about-cards">
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                        <h3>Education</h3>
+
+                        <p>MCA Student</p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-code"></i>
+
+                        <h3>Projects</h3>
+
+                        <p>3+ Completed</p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-bullseye"></i>
+
+                        <h3>Focus</h3>
+
+                        <p>Android Development</p>
+
+                    </div>
+
+
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-rocket"></i>
+
+                        <h3>Goal</h3>
+
+                        <p>Build Modern Apps</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button id="btn" class="about-btn">
+
+                Read More
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===== JAVASCRIPT ===== -->
+
+    <script>
+
+        let btn =
+            document.getElementById("btn");
+
+        let moreContent =
+            document.getElementById("moreContent");
+
+
+
+        btn.onclick = function () {
+
+            if (moreContent.style.display === "none") {
+
+                moreContent.style.display = "block";
+
+                btn.innerHTML = "Show Less";
+
+            }
+
+            else {
+
+                moreContent.style.display = "none";
+
+                btn.innerHTML = "Read More";
+
+            }
+
+        }
+
+    </script>
+
+    <!-- Skills -->
+
+    <section class="skills" id="skills">
+
+        <h2 class="heading">
+            My <span>Skills</span>
+        </h2>
+
+        <div class="skills-container">
+
+            <!-- Kotlin -->
+
+            <div class="skills-box">
+                <i class="fa-brands fa-android"></i>
+                <h3>Kotlin</h3>
+            </div>
+
+            <!-- Firebase -->
+
+            <div class="skills-box">
+                <i class="fa-solid fa-fire"></i>
+                <h3>Firebase</h3>
+            </div>
+
+            <!-- SQLite -->
+
+            <div class="skills-box">
+                <i class="fa-solid fa-database"></i>
+                <h3>SQLite</h3>
+            </div>
+            <!-- Flutter -->
+
+            <div class="skills-box">
+
+                <img src="images/flutter.png" class="skill-img">
+
+                <h3>Flutter</h3>
+
+            </div>
+
+
+
+            <!-- Java -->
+
+            <div class="skills-box">
+
+                <i class="fa-brands fa-java"></i>
+
+                <h3>Java</h3>
+
+            </div>
+
+            <!-- Dart -->
+
+            <div class="skills-box">
+                <i class="fa-solid fa-code"></i>
+                <h3>Dart</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+
+    <section class="projects" id="projects">
+
+        <h2 class="heading">
+            Latest <span>Projects</span>
+        </h2>
+
+       <div class="projects-container">
+
+    <!-- PROJECT 1 -->
+
+    <div class="project-box">
+
+        <img src="images/project1.png">
+
+        <div class="project-layer">
+
+            <h4>Lacafeteria App</h4>
+
+            <p>
+                Developed LaCafeteria Android app using Kotlin and SQLite in Android Studio with admin management system.
+            </p>
+
+            <a href="https://github.com/mahekkasundra120904-max/LacafeteriaApp">
+
+                <i class="fa-brands fa-github"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- PROJECT 2 -->
+
+    <div class="project-box">
+
+        <img src="images/project2.jpg">
+
+        <div class="project-layer">
+
+            <h4>Study Material App</h4>
+
+            <p>
+                Android study material application for BCA students.
+            </p>
+
+            <a href="https://github.com/mahekkasundra120904-max/StudyMaterialApp">
+
+                <i class="fa-brands fa-github"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- PROJECT 3 -->
+
+    <div class="project-box">
+
+        <img src="images/project3.jpg">
+
+        <div class="project-layer">
+
+            <h4>Portfolio Website</h4>
+
+            <p>
+                Personal portfolio website with modern responsive UI design.
+            </p>
+
+            <a href="https://github.com/mahekkasundra120904-max">
+
+                <i class="fa-brands fa-github"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+
+    <section class="contact" id="contact">
+
+        <h2 class="heading">
+            Contact <span>Me</span>
+        </h2>
+
+        <div class="contact-container">
+
+            <!-- NAME -->
+
+            <div class="contact-box">
+
+                <i class="fa-solid fa-user"></i>
+
+                <h3>Mahek Kasundra</h3>
+
+            </div>
+
+
+
+            <!-- PHONE -->
+
+            <div class="contact-box">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <h3>+91 9979452652</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <div class="footer-text">
+
+            <p>
+                Copyright &copy; 2026 by Mahek Kasundra | All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
